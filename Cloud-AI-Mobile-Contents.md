@@ -17,3 +17,6 @@ Cloud AI Mobile 교육 과정
 </div>
 </details>
 
+# Python 
+# ML
+# Azure
